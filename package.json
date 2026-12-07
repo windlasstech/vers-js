@@ -67,7 +67,7 @@
     "verify:runtime": "pnpm run build && pnpm run smoke:runtime"
   },
   "devDependencies": {
-    "@fast-check/vitest": "^0.5.0",
+    "@fast-check/vitest": "^0.6.0",
     "@tsconfig/node22": "^22.0.6",
     "@vitest/coverage-v8": "^5.0.3",
     "fast-check": "^4.10.2",
